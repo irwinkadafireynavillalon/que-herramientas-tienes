@@ -1,5 +1,5 @@
 {
-  "planFirst": false,
+  "planFirst": true,
   "effort": "medium",
   "runner": "auto",
   "branchPerChat": false
