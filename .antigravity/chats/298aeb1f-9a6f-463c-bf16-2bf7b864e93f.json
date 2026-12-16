@@ -3,6 +3,31 @@
   "name": "que herramientas tienes?",
   "createdAt": "2026-12-16T05:48:13.561Z",
   "filename": "298aeb1f-9a6f-463c-bf16-2bf7b864e93f.json",
-  "geminiStarted": false,
-  "messages": []
+  "geminiStarted": true,
+  "messages": [
+    {
+      "id": "2b263bc0-ac70-4276-87fa-37f840c09bb2",
+      "role": "user",
+      "content": "Español",
+      "status": "pending",
+      "model": "gemini-3.8-flash-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-16T05:48:56.852Z",
+      "sender": "ios",
+      "is_cancelled": false
+    },
+    {
+      "id": "f1305f40-8e88-4404-9108-4b9344d0f21f",
+      "role": "agent",
+      "content": "Your weekly Google allowance for this model is used up.\nIt comes back in about 5 days.\nTwo ways to keep going now:\n- Pick another model in the app — each family has its own allowance, and the picker shows what's left.\n- Get more from Google: https://antigravity.google/g1-upgrade",
+      "status": "error",
+      "model": "gemini-3.8-flash-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": "2b263bc0-ac70-4276-87fa-37f840c09bb2",
+      "created_at": "2026-12-16T05:49:00.527Z",
+      "sender": "macOS",
+      "is_cancelled": false
+    }
+  ]
 }
